@@ -1,0 +1,19 @@
+[server]
+address = "127.0.0.1"
+port = 7878
+
+[simulation]
+num_drones = 5
+num_workers = 3
+send_interval_ms = 500
+
+[detection]
+altitude_drop_threshold = 30.0
+speed_spike_threshold = 15.0
+battery_warning_threshold = 20.0
+battery_critical_threshold = 10.0
+signal_lost_seconds = 5
+rolling_window = 10
+
+[logging]
+alert_log_file = "alerts.log"
